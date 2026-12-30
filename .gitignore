@@ -1,1 +1,7 @@
-.env\n.venv/\nnode_modules/\ndist/\n__pycache__/\n*.py[cod]\netds.db\n
+.env
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+etds.db

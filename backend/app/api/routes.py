@@ -8,11 +8,21 @@ from app.core.database import get_db
 from app.core.config import settings
 from app.core.security import verify_password, hash_password, token_for, current_user, admin_user
 from app.models import User, Device, Telemetry, Alert
-from app.schemas import DeviceRegister, TelemetryIn, DeviceOut
+from app.schemas import DeviceRegister, TelemetryIn, DeviceOut, LocationPositionIn
 from app.services.detection import inspect_readings
 from app.services.live import live
+from app.services.locations import list_locations, save_location
 
 router = APIRouter(prefix="/api")
+
+@router.get("/map/locations")
+def map_locations(db: Session = Depends(get_db), user=Depends(current_user)):
+    return list_locations(db)
+
+@router.put("/map/locations")
+def save_map_location(payload: LocationPositionIn, db: Session = Depends(get_db),
+                      user=Depends(current_user)):
+    return save_location(payload, db)
 
 @router.post("/auth/login")
 def login(form: OAuth2PasswordRequestForm = Depends(), db: Session = Depends(get_db)):

@@ -1,0 +1,108 @@
+.meterWorkspace {width:min(1600px,100%);margin:0 auto;padding:28px 30px 38px;color:var(--text)}
+#live-meter-monitoring {scroll-margin-top:66px;border-top:1px solid var(--line);background:var(--bg)}
+.meterPageHead,.meterSelection,.meterPanelHead,.meterHeadActions,.meterControls,.readingTileTop,.trendLegend {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.meterPageHead {margin-bottom:22px;align-items:flex-end}
+.meterPageHead h1 {font:650 clamp(27px,3vw,42px)/1.1 Inter,'Segoe UI',Arial,sans-serif;letter-spacing:-1.5px;margin:9px 0 5px}
+.meterPageHead p,.meterSelection small {font-size:13px;color:var(--muted);margin:0;line-height:1.5}
+.meterHeadActions {justify-content:flex-end;flex-wrap:wrap}
+.streamBadge,.meterAction {display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:9px;padding:9px 12px;font-size:12px;white-space:nowrap;background:var(--panel);color:var(--muted)}
+.streamBadge.connected {color:#68dbba;border-color:#45c9a63d;background:#31b99113}
+.meterAction {color:var(--blue);cursor:pointer}
+.meterAction:hover,.meterSelection select:hover {border-color:#42c9ad}
+.meterLayout {display:grid;gap:16px}
+.meterLayout.withRegistry {grid-template-columns:minmax(210px,260px) minmax(0,1fr);align-items:start}
+.meterDetails {min-width:0;display:grid;gap:16px}
+.meterSelection,.meterPanel {background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.meterSelection {padding:16px 18px;flex-wrap:wrap}
+.sectionKicker {font-size:9px;letter-spacing:1.4px;font-weight:700;color:#65baa6}
+.meterSelection h2,.meterPanelHead h2 {font:650 20px/1.25 Inter,'Segoe UI',Arial,sans-serif;letter-spacing:-.5px;margin:4px 0 2px}
+.meterSelection select,.meterControls select {background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 11px;font-size:12px;max-width:100%}
+.readingGrid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.readingTile {--tone:#40d1b3;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:13px;text-align:left;color:var(--text);padding:15px 15px 9px;overflow:hidden}
+.readingTile.tone1 {--tone:#6fc5e9}.readingTile.tone2 {--tone:#e9b664}.readingTile.tone3 {--tone:#a39aef}
+.readingTile.selected {border-color:var(--tone);box-shadow:inset 0 2px var(--tone)}
+.readingTile:disabled {cursor:default;opacity:.7}
+.readingTileTop {color:var(--tone);font-size:12px}
+.readingTileTop span {display:flex;gap:6px;align-items:center}
+.readingTile strong {display:block;font:650 clamp(23px,2.5vw,36px)/1.25 Inter,'Segoe UI',Arial,sans-serif;letter-spacing:-1px;margin:9px 0 5px;white-space:nowrap}
+.readingTile strong small,.gaugeWidget strong small {font-size:13px;font-weight:500;color:var(--muted);letter-spacing:0}
+.metricBars,.barEmpty {display:block;width:100%;height:42px}
+.metricBars rect {fill:var(--tone);opacity:.72}
+.meterVisualGrid {display:grid;grid-template-columns:minmax(0,1.9fr) minmax(230px,1fr);gap:16px}
+.meterPanel {padding:18px;min-width:0;box-shadow:0 9px 25px #0002}
+.meterPanelHead {align-items:flex-start}
+.meterPanelHead>svg {color:var(--blue)}
+.meterPanelHead h2 {font-size:18px}
+.meterControls {flex-wrap:wrap;justify-content:flex-end;gap:6px}
+.meterControls select {padding:7px 8px;font-size:11px}
+.largeTrend {height:235px;margin-top:12px}
+.trendLegend {justify-content:flex-start;color:var(--muted);font-size:11px;gap:7px;margin-top:4px}
+.trendLegend i {width:8px;height:8px;border-radius:50%;background:#36d7b9}
+.trendLegend span {margin-left:auto}
+.gaugeGrid {display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:15px 0 9px}
+.gaugeWidget {position:relative;text-align:center;border:1px solid var(--line);background:var(--panel2);border-radius:10px;padding:10px 5px}
+.gaugeLabel {font-size:11px;color:var(--muted)}
+.gaugeWidget svg {display:block;width:100%;max-width:135px;margin:5px auto -4px}
+.gaugeWidget strong {font-size:20px;letter-spacing:-.7px;display:block;line-height:1.2}
+.gaugeWidget span,.meterMuted {font-size:11px;color:var(--muted);line-height:1.5}
+.gaugeWidget span {display:block;margin-top:4px}
+.meterListItems {display:grid;gap:6px;margin-top:12px}
+.meterListItems button {display:flex;align-items:center;gap:9px;text-align:left;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:10px;min-width:0}
+.meterListItems button.chosen {border-color:#36c7a78a;background:#2bb89917}
+.meterListItems b,.meterListItems small {display:block;font-size:12px;overflow:hidden;text-overflow:ellipsis}
+.meterListItems small {font-size:10px;color:var(--muted);margin-top:3px}
+.meterState {width:8px;height:8px;border-radius:50%;background:#84918c;flex-shrink:0}
+.meterState.recent {background:#44d6a8;box-shadow:0 0 8px #44d6a866}
+.meterState.stale {background:#e7b362}
+.meterSearch {display:flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:8px;padding:8px;margin-top:13px;color:var(--muted)}
+.meterSearch input {width:100%;min-width:0;background:none;border:0;color:var(--text);font-size:12px;outline:none}
+.meterEmpty {height:100%;min-height:65px;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:12px}
+.readingTable td {font-size:12px}
+.mapLayout {display:grid;grid-template-columns:minmax(0,3fr) minmax(250px,1fr);gap:16px;align-items:start}
+.assetMapSvg {width:100%;display:block;border:1px solid var(--line);border-radius:12px;background:#172320}
+.mapNode {cursor:pointer;outline:none}
+.mapNode:hover circle:first-child,.mapNode:focus-visible circle:first-child {stroke:#8bf4d9;stroke-width:4}
+.mapReadingHead {display:flex;align-items:center;gap:7px;color:var(--blue);font-size:12px;margin:20px 0 8px}
+.mapReadings {display:grid}
+.mapReadings>div {display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}
+.mapReadings b {color:var(--text)}
+.mapViewControls {display:flex;gap:5px;margin-top:12px}
+.mapViewControls button,.coordinateEditor input {background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:7px;padding:7px 10px;font-size:12px}
+.mapViewControls button.active {border-color:#3ac5a7;color:#5dd6ba}
+.coordinateDetails {border-top:1px solid var(--line);margin-top:18px;padding-top:12px;font-size:12px}
+.coordinateDetails summary {cursor:pointer;color:var(--blue)}
+.coordinateEditor,.coordinateEditor>div {display:grid;gap:8px}
+.coordinateEditor>div {grid-template-columns:1fr 1fr}
+.coordinateEditor label {display:grid;gap:4px;color:var(--muted)}
+.coordinateEditor input {width:100%;min-width:0}
+.locationSelect {width:100%;margin:12px 0 0;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px;font-size:12px}
+.geoMapWrap {margin-top:12px;isolation:isolate;min-width:0;max-width:100%}
+.geoMapFrame {position:relative;overflow:hidden;border:1px solid var(--line);border-radius:12px}
+.geoMap {position:relative;isolation:isolate;overflow:hidden!important;height:clamp(360px,55vh,680px);width:100%;box-sizing:border-box;background:#c9dce5!important;z-index:0}
+.geoMap .leaflet-overlay-pane svg {max-width:none!important;max-height:none!important}
+.geoMapFrame.placing .geoMap {cursor:crosshair}
+.geoMapFoot {display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;padding:0 0 10px;color:var(--muted);font-size:11px}
+.geoMapFoot label {display:flex;align-items:center;gap:5px;color:var(--text);cursor:pointer}
+.geoMap .leaflet-control-attribution {background:#1d2b25df;color:#a6b6ad;font-size:9px}
+.geoMap .leaflet-control-attribution a {color:#8cdbbd}
+.geoMap .leaflet-control-zoom a {background:#263b32;color:#e3eee7;border-color:#4a6054}
+.geoMap .geoLocationLabel {background:#203a30;color:#cce8d9;border:1px solid #527564;border-radius:6px;font-size:10px;box-shadow:0 2px 8px #0004}
+.geoMap .geoLocationLabel.leaflet-tooltip-top:before {border-top-color:#527564}
+@media(max-width:1100px){
+  .meterVisualGrid {grid-template-columns:1fr}
+  .gaugeGrid {max-width:500px}
+}
+@media(max-width:800px){
+  .meterWorkspace {padding:20px 15px 30px}
+  .meterLayout.withRegistry,.mapLayout {grid-template-columns:1fr}
+  .meterListItems {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .readingGrid {grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+}
+@media(max-width:520px){
+  .meterPageHead,.meterPanelHead {align-items:flex-start;flex-wrap:wrap}
+  .meterPanel {padding:13px}
+  .meterListItems {grid-template-columns:1fr}
+  .readingTile {padding:11px}
+  .largeTrend {height:195px}
+  .meterControls {justify-content:flex-start}
+}
