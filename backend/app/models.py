@@ -50,3 +50,9 @@ class Alert(Base):
     status: Mapped[str] = mapped_column(String(30), default="open")
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now_utc)
     resolved_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+
+class LocationPosition(Base):
+    __tablename__ = "location_positions"
+    location_label: Mapped[str] = mapped_column(String(200), primary_key=True)
+    latitude: Mapped[float]
+    longitude: Mapped[float]

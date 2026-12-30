@@ -32,3 +32,8 @@ class DeviceOut(BaseModel):
     capabilities: list[str]
     is_active: bool
     last_seen: datetime | None
+
+class LocationPositionIn(BaseModel):
+    location_label: str = Field(min_length=1, max_length=200)
+    latitude: float = Field(ge=-90, le=90, allow_inf_nan=False)
+    longitude: float = Field(ge=-180, le=180, allow_inf_nan=False)
